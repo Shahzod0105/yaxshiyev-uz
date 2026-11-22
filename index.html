@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yaxshiyev.uz — ta'lim loyihalari</title>
+<meta name="description" content="Shahzod Yaxshiyev: shaxsiy sahifa, onlayn o'quv platformalari, kitoblar va Telegram botlar.">
+<link rel="canonical" href="https://yaxshiyev.uz/">
+<meta property="og:title" content="Yaxshiyev.uz">
+<meta property="og:image" content="https://yaxshiyev.uz/photo.jpg">
+<meta property="og:description" content="Shaxsiy sahifa, o'quv platformalari, kitoblar va Telegram botlar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, confident portal — the front door to all projects
+   IDEA: a personal welcome — a teacher opening the door
+   PICTURE: large round portrait ringed in orange, warm greeting signed by hand
+   COLOUR and TYPE: sea-teal ground, warm paper cards, container orange; Onest
+   LAYOUT: full-bleed teal hero with hub map, then a grid of station cards */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f2ea,#0f1a1b);--card:light-dark(#fffdf8,#162426);--ink:light-dark(#14211f,#ece7dd);
+--mut:light-dark(#55615e,#a9b3ae);--line:light-dark(#e2dbcd,#26393a);
+--sea:#0f4c4a;--sea2:#0b3836;--org:#f26b1d;--orgt:light-dark(#b8490c,#ff9a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Onest,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+header{background:var(--sea);color:#f6f2ea;overflow:hidden}
+.top{display:flex;align-items:center;gap:12px;padding-block:14px}
+.logo{font-weight:800;display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:8px;background:var(--org);display:grid;place-items:center;font-style:normal;color:#fff;font-size:14px}
+.lang{margin-inline-start:auto;display:flex;border:1px solid #ffffff40;border-radius:10px;overflow:hidden}
+.lang button{font:600 14px Onest,sans-serif;background:none;color:inherit;border:0;min-height:40px;min-width:44px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--org);color:#fff}
+button:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(32px,5vw,72px)}
+h1{font-size:clamp(36px,5.4vw,58px);line-height:1.04;margin:0 0 16px;font-weight:800;text-wrap:balance}
+.lead{font-size:18px;opacity:.92;margin:0 0 24px;max-width:32em}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--org);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:#ff7d33}
+.pic{position:relative;justify-self:center;width:min(100%,420px);aspect-ratio:1}
+.pic::before{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px dashed #ffffff40}
+.badge{position:absolute;right:2%;bottom:8%;width:26%;aspect-ratio:1;border-radius:50%;background:var(--org);box-shadow:0 0 0 8px var(--sea);display:grid;place-items:center;text-align:center;color:#fff;font-weight:800;font-size:clamp(13px,1.6vw,18px);line-height:1.1}
+.pic img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:6px solid var(--org);box-shadow:0 30px 60px #0007;display:block}
+.hi{color:#ffb98c;font-weight:700;font-size:20px;margin:0 0 8px}
+.lead2{opacity:.85;margin:-8px 0 26px;max-width:32em}
+.sign{font-size:22px;font-style:italic;color:#ffb98c;margin:18px 0 0;font-weight:500}
+main.wrap{padding-block:clamp(36px,5vw,72px)}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.1;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.st{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;text-decoration:none;transition:transform .2s,border-color .2s}
+a.st:hover{transform:translateY(-3px);border-color:var(--org)}
+.st .num{width:40px;height:40px;border-radius:50%;border:3px solid var(--org);display:grid;place-items:center;font-weight:800;color:var(--orgt);margin-bottom:6px}
+.st h3{margin:0;font-size:20px;line-height:1.25}
+.st .dom{font-size:14px;color:var(--orgt);font-weight:600;overflow-wrap:anywhere}
+.st p{margin:0;color:var(--mut);font-size:15.5px}
+.tag{align-self:flex-start;margin-top:8px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--sea) 18%,transparent);color:light-dark(#0f4c4a,#7fd0c8)}
+.tag.soon{background:color-mix(in srgb,var(--org) 16%,transparent);color:var(--orgt)}
+.st.off{opacity:.85}
+.bots{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.bots a{font-size:14px;font-weight:600;color:var(--orgt);text-decoration:none;padding:6px 10px;border:1px solid var(--line);border-radius:8px;min-height:36px;display:inline-flex;align-items:center}
+@media(prefers-reduced-motion:reduce){.st{transition:none}}
+footer{background:var(--sea2);color:#d9e2de}footer .wrap{padding-block:28px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{margin:0}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.pic{width:min(70%,280px)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="logo" href="#"><i>Y</i><span>yaxshiyev.uz</span></a>
+    <div class="lang" role="group" aria-label="Til / Язык / Language"><button type="button" data-l="uz">UZ</button><button type="button" data-l="ru">RU</button><button type="button" data-l="en">EN</button></div>
+  </div>
+  <div class="wrap hero">
+    <div class="pic"><img src="photo.jpg" width="600" height="600" alt="Shahzod Yaxshiyev"><span class="badge">TDIU</span></div>
+    <div>
+      <p class="hi" data-t="hi"></p>
+      <h1 data-t="h1"></h1>
+      <p class="lead" data-t="lead"></p>
+      <p class="lead2" data-t="lead2"></p>
+      <a class="btn" href="https://shahzod.yaxshiyev.uz/" data-t="cta"></a>
+      <p class="sign">— Shahzod</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <h2 data-t="h2"></h2>
+  <div class="grid" id="st"></div>
+</main>
+<footer><div class="wrap"><p>© 2026 Yaxshiyev.uz</p><p>shahzodtaylqei@gmail.com</p></div></footer>
+<script>
+{
+const T={
+uz:{bTitle:"JO'NASHLAR",bDest:"YO'NALISH",bGate:"MANZIL",bStat:"HOLAT",hi:"Assalomu alaykum!",h1:"Men Shahzod Yaxshiyev — o'qituvchi va tadqiqotchiman",lead:"Toshkent davlat iqtisodiyot universitetida logistika va iqtisodiy xavfsizlikdan dars beraman.",lead2:"Bu sahifada talabalar va hamkasblar uchun yaratgan loyihalarim jamlangan. Xush kelibsiz!",cta:"Shaxsiy sahifaga o'tish →",h2:"Loyihalar",open:"Ochiq",soon:"Tez orada",
+s:[["Shaxsiy sahifa", "shahzod.yaxshiyev.uz", "Biografiya, nashrlar, fanlar va tadbirlar."], ["Logistika platformasi", "logistika.yaxshiyev.uz", "«Logistika asoslari 2» va boshqa logistika fanlari: materiallar, testlar, natijalar."], ["Iqtisodiy xavfsizlik platformasi", "xavfsizlik.yaxshiyev.uz", "Korxona moliyaviy hisobotlari asosida iqtisodiy xavfsizlik darajasini tahlil qilish."], ["Biznes va tadbirkorlik asoslari platformasi", "biznes.yaxshiyev.uz", "Biznes g'oyadan tashkil etishgacha: video darslar, ma'ruza matnlari va amaliy topshiriqlar."], ["Kitoblar va qo'llanmalar", "kitob.yaxshiyev.uz", "AnyLogic tarjimasi, «Omborxona logistikasi», dual ta'lim bo'yicha uslubiy qo'llanma."], ["Telegram botlar", "t.me", "Talabalar va o'qituvchilar uchun kundalik yordamchilar."], ["Iqtidorli talabalarim loyihalari", "talabalar.yaxshiyev.uz", "Ilmiy rahbarligimda talabalar tayyorlagan maqolalar, tadqiqotlar va loyihalar."], ["Qo'shimcha loyihalar", "loyihalar.yaxshiyev.uz", "Tajriba va kichik loyihalar: botlar, vositalar va boshqa raqamli ishlar."]],
+bots:["TDIU dars jadvali","Test tizimi"],d:["SHAXSIY","LOGISTIKA","XAVFSIZLIK","KITOBLAR","TG BOTLAR"]},
+ru:{bTitle:"ОТПРАВЛЕНИЯ",bDest:"НАПРАВЛЕНИЕ",bGate:"АДРЕС",bStat:"СТАТУС",hi:"Здравствуйте!",h1:"Я Шахзод Яхшиев — преподаватель и исследователь",lead:"Преподаю логистику и экономическую безопасность в Ташкентском государственном экономическом университете.",lead2:"Здесь собраны проекты, которые я создаю для студентов и коллег. Добро пожаловать!",cta:"Перейти на личный сайт →",h2:"Проекты",open:"Открыт",soon:"Скоро",
+s:[["Личный сайт", "shahzod.yaxshiyev.uz", "Биография, публикации, дисциплины и мероприятия."], ["Платформа по логистике", "logistika.yaxshiyev.uz", "«Основы логистики 2» и другие курсы: материалы, тесты, результаты."], ["Платформа экономической безопасности", "xavfsizlik.yaxshiyev.uz", "Анализ уровня экономической безопасности предприятия по финансовой отчётности."], ["Платформа «Основы бизнеса и предпринимательства»", "biznes.yaxshiyev.uz", "От бизнес-идеи до организации: видеоуроки, тексты лекций и практические задания."], ["Книги и пособия", "kitob.yaxshiyev.uz", "Перевод AnyLogic, «Складская логистика», пособие по дуальному обучению."], ["Telegram-боты", "t.me", "Ежедневные помощники для студентов и преподавателей."], ["Проекты моих талантливых студентов", "talabalar.yaxshiyev.uz", "Статьи, исследования и проекты студентов под моим научным руководством."], ["Дополнительные проекты", "loyihalar.yaxshiyev.uz", "Эксперименты и небольшие проекты: боты, инструменты и другие цифровые работы."]],
+bots:["Расписание ТГЭУ","Система тестов"],d:["ЛИЧНЫЙ","ЛОГИСТИКА","БЕЗОПАСН.","КНИГИ","TG БОТЫ"]},
+en:{bTitle:"DEPARTURES",bDest:"DESTINATION",bGate:"GATE",bStat:"STATUS",hi:"Hello!",h1:"I'm Shakhzod Yakhshiev — teacher and researcher",lead:"I teach logistics and economic security at Tashkent State University of Economics.",lead2:"Here you'll find the projects I build for students and colleagues. Welcome!",cta:"Go to personal site →",h2:"Projects",open:"Live",soon:"Coming soon",
+s:[["Personal site", "shahzod.yaxshiyev.uz", "Biography, publications, courses and events."], ["Logistics platform", "logistika.yaxshiyev.uz", "“Fundamentals of Logistics 2” and other courses: materials, tests, results."], ["Economic security platform", "xavfsizlik.yaxshiyev.uz", "Assessing an enterprise's economic security from its financial statements."], ["Business and entrepreneurship basics platform", "biznes.yaxshiyev.uz", "From a business idea to a running organisation: video lessons, lecture texts and practical tasks."], ["Books and guides", "kitob.yaxshiyev.uz", "AnyLogic translation, “Warehouse Logistics”, a guide to dual education."], ["Telegram bots", "t.me", "Everyday helpers for students and teachers."], ["My talented students' projects", "talabalar.yaxshiyev.uz", "Papers, research and projects by students under my supervision."], ["Other projects", "loyihalar.yaxshiyev.uz", "Experiments and small projects: bots, tools and other digital work."]],
+bots:["TSUE timetable","Testing system"],d:["PERSONAL","LOGISTICS","SECURITY","BOOKS","TG BOTS"]}};
+const LIVE=[true,false,false,false,false,true,false,false];
+const BOTS=["tsue_tdiu_bot","tsue_test_bot"];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+const set=l=>{
+  const t=T[l]||T.uz;document.documentElement.lang=l;
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);
+  document.getElementById('st').innerHTML=t.s.map(([h,d,p],i)=>{
+    const inner=`<span class="num">${i+1}</span><h3>${esc(h)}</h3><span class="dom">${esc(d)}</span><p>${esc(p)}</p>`;
+    if(i===5)return `<div class="st">${inner}<div class="bots">${BOTS.map((b,j)=>`<a href="https://t.me/${b}" target="_blank" rel="noopener">@${b} · ${esc(t.bots[j])}</a>`).join('')}</div></div>`;
+    return LIVE[i]?`<a class="st" href="https://${d}/">${inner}<span class="tag">${esc(t.open)}</span></a>`:`<div class="st off">${inner}<span class="tag soon">${esc(t.soon)}</span></div>`;
+  }).join('');
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==l));
+  try{localStorage.setItem('lang',l)}catch(e){}
+};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
+let s='uz';try{s=localStorage.getItem('lang')||'uz'}catch(e){}
+set(s);
+}
+</script>
+</body>
+</html>
